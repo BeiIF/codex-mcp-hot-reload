@@ -1,0 +1,22 @@
+{
+  "name": "codex-mcp-hot-reload",
+  "version": "0.1.0",
+  "description": "Keep a stable MCP stdio connection while reloading an idle worker after source changes.",
+  "author": {
+    "name": "BeiIF"
+  },
+  "interface": {
+    "displayName": "Codex MCP Hot Reload",
+    "shortDescription": "Reload an idle MCP worker without restarting Codex.",
+    "longDescription": "Runs a stable stdio supervisor around a local MCP server, watches configured source and data files, and replaces the worker only when no request is in flight.",
+    "developerName": "BeiIF",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Check the MCP hot-reload supervisor status."
+    ]
+  }
+}

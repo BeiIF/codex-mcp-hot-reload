@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jumpserver-junos-mcp-hot-reload": {
+      "command": "node",
+      "args": ["scripts/mcp-supervisor.mjs"],
+      "cwd": "C:/path/to/Juniper/plugins/codex-mcp-hot-reload",
+      "env": {
+        "MCP_WORKER_COMMAND": "node",
+        "MCP_WORKER_ARGS_JSON": "[\"C:\\\\path\\\\to\\\\Juniper\\\\mcp\\\\jumpserver-junos-mcp\\\\src\\\\index.js\"]",
+        "MCP_WORKER_CWD": "C:/path/to/Juniper/mcp/jumpserver-junos-mcp",
+        "MCP_WATCH_PATHS": "C:/path/to/Juniper/mcp/jumpserver-junos-mcp/src;C:/path/to/Juniper/mcp/jumpserver-junos-mcp/runtime-inventory.json;C:/path/to/Juniper/mcp/jumpserver-junos-mcp/runtime-overrides.json;C:/path/to/Juniper/mcp/jumpserver-junos-mcp/operation-templates.json",
+        "MCP_RELOAD_DEBOUNCE_MS": "400"
+      }
+    }
+  }
+}
